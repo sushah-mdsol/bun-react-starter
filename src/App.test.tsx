@@ -6,5 +6,5 @@ afterEach(cleanup);
 
 test("renders the heading", () => {
   render(<App />);
-  expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Hello");
+  expect(screen.getByRole("heading", { level: 1 }).textContent).toBe("Nimbus UI");
 });
